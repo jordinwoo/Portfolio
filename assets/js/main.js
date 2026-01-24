@@ -50,13 +50,13 @@ fetch('footer.html')
 /* =========================================
    MODAL FUNCTIONS
 ========================================= */
-fetch('modals.html')
+fetch('legal.html')
   .then(res => res.text())
   .then(html => {
     document.getElementById('modals-container').innerHTML = html
   })
   .catch(err => console.error('Modals failed to load:', err))
-  
+
 function openModal(modalId) {
   document.getElementById(modalId).classList.add('show')
   document.body.style.overflow = 'hidden'
