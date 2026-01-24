@@ -79,7 +79,7 @@ document.getElementById('terms-link')?.addEventListener('click', () => {
 /* Close modal when clicking outside */
 window.addEventListener('click', event => {
   if (event.target.classList.contains('modal')) {
-    event.target.classList.remove('show')
+    event.target.classList.remove('hidden')
     document.body.style.overflow = 'auto'
   }
 })
