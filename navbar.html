@@ -1,0 +1,33 @@
+<nav id="nav" class="fixed top-0 w-full z-50 transition-all duration-300 py-6 shadow-md"
+        style="background-color: #fafaf8;">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="#hero" class="flex items-center space-x-2 hover:opacity-80 transition-opacity">
+                <span class="text-3xl font-light text-gray-800 bodoni-font">Jordin Woo</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex space-x-8 text-sm tracking-wider">
+                <a href="#hero" class="custom-hover transition-colors">INDEX</a>
+                <a href="#PROJECTS" class="custom-hover transition-colors">PROJECTS</a>
+                <a href="#capabilities" class="custom-hover transition-colors">STUDIO</a>
+                <a href="#contact" class="custom-hover transition-colors">CONTACT</a>
+            </div>
+
+            <!-- Mobile Hamburger Button -->
+            <button id="mobile-menu-btn" class="md:hidden flex flex-col space-y-1.5 focus:outline-none">
+                <span class="block w-6 h-0.5 bg-gray-800 transition-all"></span>
+                <span class="block w-6 h-0.5 bg-gray-800 transition-all"></span>
+                <span class="block w-6 h-0.5 bg-gray-800 transition-all"></span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+            <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col space-y-4 text-sm tracking-wider">
+                <a href="#hero" class="custom-hover transition-colors">INDEX</a>
+                <a href="#PROJECTS" class="custom-hover transition-colors">PROJECTS</a>
+                <a href="#capabilities" class="custom-hover transition-colors">STUDIO</a>
+                <a href="#contact" class="custom-hover transition-colors">CONTACT</a>
+            </div>
+        </div>
+    </nav>
