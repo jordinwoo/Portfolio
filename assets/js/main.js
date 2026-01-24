@@ -58,12 +58,12 @@ fetch('legal.html')
   .catch(err => console.error('Modals failed to load:', err))
 
 function openModal(modalId) {
-  document.getElementById(modalId).classList.add('show')
+  document.getElementById(modalId).classList.add('hidden')
   document.body.style.overflow = 'hidden'
 }
 
 function closeModal(modalId) {
-  document.getElementById(modalId).classList.remove('show')
+  document.getElementById(modalId).classList.remove('hidden')
   document.body.style.overflow = 'auto'
 }
 
