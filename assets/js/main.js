@@ -54,32 +54,31 @@ fetch('legal.html')
   .then(res => res.text())
   .then(html => {
     document.getElementById('modals-container').innerHTML = html
+
+    // Attach listeners AFTER modals load
+    document.getElementById('privacy-link')?.addEventListener('click', () => {
+      openModal('privacy-modal')
+    })
+
+    document.getElementById('terms-link')?.addEventListener('click', () => {
+      openModal('terms-modal')
+    })
   })
   .catch(err => console.error('Modals failed to load:', err))
 
 function openModal(modalId) {
-  document.getElementById(modalId).classList.add('hidden')
+  document.getElementById(modalId).classList.add('show')
   document.body.style.overflow = 'hidden'
 }
 
 function closeModal(modalId) {
-  document.getElementById(modalId).classList.remove('hidden')
+  document.getElementById(modalId).classList.remove('show')
   document.body.style.overflow = 'auto'
 }
 
-/* Modal triggers */
-document.getElementById('privacy-link')?.addEventListener('click', () => {
-  openModal('privacy-modal')
-})
-
-document.getElementById('terms-link')?.addEventListener('click', () => {
-  openModal('terms-modal')
-})
-
-/* Close modal when clicking outside */
 window.addEventListener('click', event => {
   if (event.target.classList.contains('modal')) {
-    event.target.classList.remove('hidden')
+    event.target.classList.remove('show')
     document.body.style.overflow = 'auto'
   }
 })
