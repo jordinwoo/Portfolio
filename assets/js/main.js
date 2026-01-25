@@ -89,3 +89,30 @@ function closeModal(modalId) {
   document.getElementById(modalId).classList.remove('show')
   document.body.style.overflow = 'auto'
 }
+
+// Detect folder depth
+const basePath = window.location.pathname.includes('/trips/')
+  ? '../../'
+  : './'
+
+// Load navbar
+fetch(`${basePath}navbar.html`)
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById('navbar-container').innerHTML = html
+  })
+
+// Load footer
+fetch(`${basePath}footer.html`)
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById('footer-container').innerHTML = html
+  })
+
+// Load privacy/terms modals
+fetch(`${basePath}legal.html`)
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById('modals-container').innerHTML = html
+  })
+  .catch(err => console.error('Modals failed to load:', err))
