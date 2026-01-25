@@ -7,7 +7,15 @@ fetch('navbar.html')
     const container = document.getElementById('navbar')
     container.innerHTML = html
 
-    // Now that the navbar exists, select elements
+    // Scroll-to-top when clicking your name
+    const siteTitle = document.getElementById('site-title')
+    if (siteTitle) {
+      siteTitle.addEventListener('click', e => {
+        e.preventDefault()
+        window.scrollTo({ top: 0, behavior: 'smooth' })
+      })
+    }
+
     const nav = document.getElementById('nav')
     const mobileMenuBtn = document.getElementById('mobile-menu-btn')
     const mobileMenu = document.getElementById('mobile-menu')
