@@ -1,277 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jordin Woo - Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects – Jordin Woo</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.1/dist/tailwind.min.css" rel="stylesheet">
 </head>
 
-<body class="bg-white text-gray-900">
-    <!-- Navigation -->
-    <nav id="nav" class="fixed top-0 w-full z-50 transition-all duration-300 py-6 shadow-md"
-        style="background-color: #fafaf8;">
-        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
-            <a href="#hero" class="flex items-center space-x-2 hover:opacity-80 transition-opacity">
-                <span class="text-3xl font-light text-gray-800 bodoni-font">Jordin Woo</span>
-            </a>
+<body class="bg-[#f5f5f0] text-gray-900">
 
-            <!-- Desktop Navigation -->
-            <div class="hidden md:flex space-x-8 text-sm tracking-wider">
-                <a href="#hero" class="custom-hover transition-colors">INDEX</a>
-                <a href="#PROJECTS" class="custom-hover transition-colors">PROJECTS</a>
-                <a href="#capabilities" class="custom-hover transition-colors">STUDIO</a>
-                <a href="#contact" class="custom-hover transition-colors">CONTACT</a>
-            </div>
+  <!-- Navbar (loaded dynamically like your other pages) -->
+  <div id="navbar-container"></div>
 
-            <!-- Mobile Hamburger Button -->
-            <button id="mobile-menu-btn" class="md:hidden flex flex-col space-y-1.5 focus:outline-none">
-                <span class="block w-6 h-0.5 bg-gray-800 transition-all"></span>
-                <span class="block w-6 h-0.5 bg-gray-800 transition-all"></span>
-                <span class="block w-6 h-0.5 bg-gray-800 transition-all"></span>
-            </button>
-        </div>
+  <main class="max-w-6xl mx-auto px-6 py-20">
+    <h1 class="text-4xl font-semibold mb-12">Projects</h1>
 
-        <!-- Mobile Navigation Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
-            <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col space-y-4 text-sm tracking-wider">
-                <a href="#hero" class="custom-hover transition-colors">INDEX</a>
-                <a href="#PROJECTS" class="custom-hover transition-colors">PROJECTS</a>
-                <a href="#capabilities" class="custom-hover transition-colors">STUDIO</a>
-                <a href="#contact" class="custom-hover transition-colors">CONTACT</a>
-            </div>
-        </div>
-    </nav>
-    <!-- Contact Section -->
-    <section id="contact" class="pt-32 pb-32 text-white" style="background-color: #2b2b2b;">
-        <div class="max-w-4xl mx-auto px-6 text-center">
-            <p class="text-xs tracking-widest mb-4" style="color: #cfcdaf;">START A PROJECT</p>
-            <h2 class="text-5xl font-light mb-6">Let's work together</h2>
-            <p class="text-lg mb-8" style="color: #cfcdaf;">
-                Available for select projects. Get in touch to discuss how we can collaborate.
-            </p>
-            <button
-                class="border-2 border-white px-8 py-3 hover:bg-white hover:text-gray-900 transition-all duration-300">
-                GET IN TOUCH
-            </button>
-        </div>
-    </section>
+    <!-- Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
 
-    <!-- Footer -->
-    <footer class="text-white py-12 border-t border-white" style="background-color: #2b2b2b;">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid md:grid-cols-4 gap-8">
-                <div>
-                    <h4 class="text-3xl font-light mb-4 bodoni-font">Jordin Woo</h4>
-                    <p class="text-sm text-gray-400">
-                        Developer and Photographer based in Victoria BC.
-                    </p>
-                </div>
+      <!-- Project Card -->
+      <div class="bg-white rounded-lg shadow p-6 hover:shadow-lg transition">
+        <img src="assets/images/project1.jpg" alt="Project 1" class="rounded mb-4">
+        <h2 class="text-xl font-semibold mb-2">Project Title</h2>
+        <p class="text-gray-700 mb-4">Short description of the project. What it is, what you built, or what tools you used.</p>
+        <a href="#" class="text-blue-600 hover:underline">View Project →</a>
+      </div>
 
-                <div>
-                    <h4 class="text-sm tracking-widest mb-4 opacity-60">NAVIGATE</h4>
-                    <div class="flex flex-col space-y-2 text-sm">
-                        <a href="#hero" class="custom-hover transition-colors">Index</a>
-                        <a href="#PROJECTS" class="custom-hover transition-colors">Projects</a>
-                        <a href="#capabilities" class="custom-hover transition-colors">Studio</a>
-                        <a href="#contact" class="custom-hover transition-colors">Contact</a>
-                    </div>
-                </div>
+      <!-- Duplicate this card for each project -->
+      <div class="bg-white rounded-lg shadow p-6 hover:shadow-lg transition">
+        <img src="assets/images/project2.jpg" alt="Project 2" class="rounded mb-4">
+        <h2 class="text-xl font-semibold mb-2">Another Project</h2>
+        <p class="text-gray-700 mb-4">A short description that explains what makes this project interesting.</p>
+        <a href="#" class="text-blue-600 hover:underline">View Project →</a>
+      </div>
 
-                <div>
-                    <h4 class="text-sm tracking-widest mb-4 opacity-60">CAPABILITIES</h4>
-                    <div class="space-y-2 text-sm">
-                        <p class="custom-hover cursor-pointer transition-colors">Development</p>
-                        <p class="custom-hover cursor-pointer transition-colors">Photography</p>
-                        <p class="custom-hover cursor-pointer transition-colors">Production</p>
-                    </div>
-                </div>
-
-                <div>
-                    <h4 class="text-sm tracking-widest mb-4 opacity-60">CONNECT</h4>
-                    <div class="flex space-x-4">
-                        <a href="https://www.linkedin.com/in/jordin-woo-319ba2193" target="_blank"
-                            rel="noopener noreferrer" class="w-5 h-5 custom-hover transition-colors">
-                            <svg fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-                            </svg>
-                        </a>
-                        <a href="https://github.com/jordinwoo" target="_blank" rel="noopener noreferrer"
-                            class="w-5 h-5 custom-hover transition-colors">
-                            <svg fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                            </svg>
-                        </a>
-                        <a href="https://www.instagram.com/jordins_photos/" target="_blank" rel="noopener noreferrer"
-                            class="w-5 h-5 custom-hover transition-colors">
-                            <svg fill="currentColor" viewBox="0 0 24 24">
-                                <path
-                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="mt-12 pt-8 border-t border-white flex justify-between text-sm text-gray-500">
-                <p>© 2026 Jordin Woo. All rights reserved.</p>
-                <div class="flex space-x-6">
-                    <span id="privacy-link" class="hover:text-white cursor-pointer transition-colors">Privacy</span>
-                    <span id="terms-link" class="hover:text-white cursor-pointer transition-colors">Terms</span>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Privacy Modal -->
-    <div id="privacy-modal" class="modal">
-        <div class="modal-content">
-            <span class="modal-close" onclick="closeModal('privacy-modal')">&times;</span>
-            <h2 class="text-3xl font-semibold mb-6">Privacy Notice</h2>
-
-            <div class="space-y-4 text-gray-700">
-                <p>
-                    <strong>What we collect:</strong> When you use this website, we may collect your name and email
-                    address if you contact us, plus basic usage data through analytics (pages visited, device type,
-                    location).
-                </p>
-
-                <p>
-                    <strong>Why we collect it:</strong> To respond to your inquiries and improve the website experience.
-                </p>
-
-                <p>
-                    <strong>Analytics:</strong> We use Google Analytics to understand how visitors use our site. You can
-                    opt out of Google Analytics tracking by installing the <a
-                        href="https://tools.google.com/dlpage/gaoptout" class="text-blue-600 hover:underline"
-                        target="_blank">Google Analytics Opt-out Browser Add-on</a>.
-                </p>
-
-                <p>
-                    <strong>Cookies:</strong> We use cookies for basic site functionality and analytics. You can control
-                    cookies through your browser settings.
-                </p>
-
-                <p>
-                    <strong>Your data:</strong> We don't sell your information. You can request deletion of your data
-                    anytime by emailing us.
-                </p>
-
-                <p>
-                    <strong>Contact:</strong> Questions about privacy? Email <a href="jordin.s.woo@gmail.com"
-                        class="text-blue-600 hover:underline">jordin.s.woo@gmail.com</a>
-                </p>
-            </div>
-        </div>
+      <!-- Add as many as you want -->
     </div>
+  </main>
 
-    <!-- Terms Modal -->
-    <div id="terms-modal" class="modal">
-        <div class="modal-content">
-            <span class="modal-close" onclick="closeModal('terms-modal')">&times;</span>
-            <h2 class="text-3xl font-semibold mb-6">Copyright & Terms of Use</h2>
+  <!-- Footer -->
+  <div id="footer-container"></div>
 
-            <div class="space-y-4 text-gray-700">
-                <p>
-                    <strong>Copyright Notice:</strong> © 2026 Jordin Woo. All rights reserved.
-                </p>
-
-                <p>
-                    All content on this website—including photography, designs, text, and code—is owned by Jordin Woo
-                    and protected by copyright law.
-                </p>
-
-                <p>
-                    <strong>You may:</strong>
-                </p>
-                <ul class="list-disc pl-6 space-y-1">
-                    <li>View and browse this website for personal use</li>
-                    <li>Share links to this website on social media</li>
-                    <li>Contact us about using our work</li>
-                </ul>
-
-                <p class="mt-4">
-                    <strong>You may NOT:</strong>
-                </p>
-                <ul class="list-disc pl-6 space-y-1">
-                    <li>Copy, reproduce, or use any photos, designs, or content without written permission</li>
-                    <li>Use automated tools to scrape or download content</li>
-                    <li>Claim our work as your own</li>
-                </ul>
-
-                <p class="mt-4">
-                    <strong>Want to use something?</strong> Just ask! Email <a href="jordin.s.woo@gmail.com"
-                        class="text-blue-600 hover:underline">jordin.s.woo@gmail.com</a> for permission.
-                </p>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        // Navbar scroll effect
-        window.addEventListener('scroll', function () {
-            const nav = document.getElementById('nav');
-            if (window.scrollY > 50) {
-                nav.classList.add('nav-scrolled', 'py-4');
-                nav.classList.remove('py-6');
-            } else {
-                nav.classList.remove('nav-scrolled', 'py-4');
-                nav.classList.add('py-6');
-            }
-        });
-
-        // Mobile menu toggle
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-
-        mobileMenuBtn.addEventListener('click', function () {
-            mobileMenu.classList.toggle('hidden');
-        });
-
-        // Close mobile menu when a link is clicked
-        const mobileLinks = mobileMenu.querySelectorAll('a');
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', function () {
-                mobileMenu.classList.add('hidden');
-            });
-        });
-
-        // Modal functionality
-        function openModal(modalId) {
-            document.getElementById(modalId).classList.add('show');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeModal(modalId) {
-            document.getElementById(modalId).classList.remove('show');
-            document.body.style.overflow = 'auto';
-        }
-
-        // Modal event listeners
-        document.getElementById('privacy-link').addEventListener('click', function () {
-            openModal('privacy-modal');
-        });
-
-        document.getElementById('terms-link').addEventListener('click', function () {
-            openModal('terms-modal');
-        });
-
-        // Close modal when clicking outside of it
-        window.addEventListener('click', function (event) {
-            if (event.target.classList.contains('modal')) {
-                event.target.classList.remove('show');
-                document.body.style.overflow = 'auto';
-            }
-        });
-    </script>
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
 </body>
-
 </html>
