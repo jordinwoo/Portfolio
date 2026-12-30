@@ -20,33 +20,33 @@
     <h1 class="text-4xl sm:text-5xl font-light mt-6 mb-2">Korea</h1>
     <p class="text-gray-600 mb-12">2025 · 6 photos · via <a class="underline" href="https://www.instagram.com/jordins_photos/" target="_blank" rel="noopener">@jordins_photos</a></p>
     <div class="columns-1 sm:columns-2 lg:columns-3 gap-4">
-      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-md focus:outline-none focus:ring-2 focus:ring-black" data-index="0" aria-label="View Locals playing janggi in the park!">
+      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden focus:outline-none focus:ring-2 focus:ring-black" data-index="0" aria-label="View Locals playing janggi in the park!">
         <img src="../../photos/korea/01.jpg" alt="Locals playing janggi in the park!" class="w-full transition duration-500 hover:scale-[1.03]" loading="lazy">
       </button>
-      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-md focus:outline-none focus:ring-2 focus:ring-black" data-index="1" aria-label="View Suwon Hwaseong Fortress">
+      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden focus:outline-none focus:ring-2 focus:ring-black" data-index="1" aria-label="View Suwon Hwaseong Fortress">
         <img src="../../photos/korea/02.jpg" alt="Suwon Hwaseong Fortress" class="w-full transition duration-500 hover:scale-[1.03]" loading="lazy">
       </button>
-      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-md focus:outline-none focus:ring-2 focus:ring-black" data-index="2" aria-label="View Highlights from Suwon Hwaseong Fortress">
+      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden focus:outline-none focus:ring-2 focus:ring-black" data-index="2" aria-label="View Highlights from Suwon Hwaseong Fortress">
         <img src="../../photos/korea/03.jpg" alt="Highlights from Suwon Hwaseong Fortress" class="w-full transition duration-500 hover:scale-[1.03]" loading="lazy">
       </button>
-      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-md focus:outline-none focus:ring-2 focus:ring-black" data-index="3" aria-label="View Bukchon Hanok Village!">
+      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden focus:outline-none focus:ring-2 focus:ring-black" data-index="3" aria-label="View Bukchon Hanok Village!">
         <img src="../../photos/korea/04.jpg" alt="Bukchon Hanok Village!" class="w-full transition duration-500 hover:scale-[1.03]" loading="lazy">
       </button>
-      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-md focus:outline-none focus:ring-2 focus:ring-black" data-index="4" aria-label="View Starfield Library 📚">
+      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden focus:outline-none focus:ring-2 focus:ring-black" data-index="4" aria-label="View Starfield Library 📚">
         <img src="../../photos/korea/05.jpg" alt="Starfield Library 📚" class="w-full transition duration-500 hover:scale-[1.03]" loading="lazy">
       </button>
-      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-md focus:outline-none focus:ring-2 focus:ring-black" data-index="5" aria-label="View Dongdaemun Design Plaza!">
+      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden focus:outline-none focus:ring-2 focus:ring-black" data-index="5" aria-label="View Dongdaemun Design Plaza!">
         <img src="../../photos/korea/06.jpg" alt="Dongdaemun Design Plaza!" class="w-full transition duration-500 hover:scale-[1.03]" loading="lazy">
       </button>
     </div>
   </main>
 
   <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-white/80 p-4 sm:p-10" role="dialog" aria-modal="true" aria-label="Photo viewer">
-    <button id="lb-close" type="button" aria-label="Close" class="absolute right-5 top-5 z-10 flex h-11 w-11 items-center justify-center rounded-full bg-white text-2xl shadow hover:bg-gray-100">×</button>
-    <button id="lb-prev" type="button" aria-label="Previous photo" class="absolute left-3 sm:left-6 top-1/2 z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white text-2xl shadow hover:bg-gray-100">‹</button>
-    <button id="lb-next" type="button" aria-label="Next photo" class="absolute right-3 sm:right-6 top-1/2 z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white text-2xl shadow hover:bg-gray-100">›</button>
+    <button id="lb-close" type="button" aria-label="Close" class="absolute right-5 top-5 z-10 flex h-11 w-11 items-center justify-center bg-white text-2xl hover:bg-gray-100">×</button>
+    <button id="lb-prev" type="button" aria-label="Previous photo" class="absolute left-3 sm:left-6 top-1/2 z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center bg-white text-2xl hover:bg-gray-100">‹</button>
+    <button id="lb-next" type="button" aria-label="Next photo" class="absolute right-3 sm:right-6 top-1/2 z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center bg-white text-2xl hover:bg-gray-100">›</button>
     <figure class="max-w-5xl text-center">
-      <img id="lightbox-img" src="" alt="" class="mx-auto w-auto max-w-full rounded-md shadow-2xl">
+      <img id="lightbox-img" src="" alt="" class="mx-auto w-auto max-w-full">
       <figcaption class="mt-4 text-sm text-gray-800">
         <span id="lb-caption" class="font-medium"></span>
         <span id="lb-location" class="block text-gray-500"></span>
