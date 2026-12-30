@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jordin Woo - Europe Photos</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/styles.css">
+  <style>
+    #lightbox { backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
+    #lightbox-img { max-height: 82vh; }
+  </style>
+</head>
+<body class="bg-[#f5f5f0] text-gray-900">
+  <main class="max-w-7xl mx-auto px-6 pt-16 pb-20">
+    <a href="../../photos.html" class="text-sm underline underline-offset-4">← All photo locations</a>
+    <h1 class="text-4xl sm:text-5xl font-light mt-6 mb-2">Europe</h1>
+    <p class="text-gray-600 mb-12">2023 - 2026 · 8 photos · via <a class="underline" href="https://www.instagram.com/jordins_photos/" target="_blank" rel="noopener">@jordins_photos</a></p>
+    <div class="columns-1 sm:columns-2 lg:columns-3 gap-4">
+      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-md focus:outline-none focus:ring-2 focus:ring-black" data-index="0" aria-label="View View points in Santa Magdalena!">
+        <img src="../../photos/italy-2026/01.jpg" alt="View points in Santa Magdalena!" class="w-full transition duration-500 hover:scale-[1.03]" loading="lazy"><span class="absolute left-3 top-3 rounded-full bg-white/85 px-3 py-1 text-xs font-medium text-gray-900 backdrop-blur">Italy</span>
+      </button>
+      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-md focus:outline-none focus:ring-2 focus:ring-black" data-index="1" aria-label="View Mountains of Alpe di Siusi!">
+        <img src="../../photos/italy-2026/02.jpg" alt="Mountains of Alpe di Siusi!" class="w-full transition duration-500 hover:scale-[1.03]" loading="lazy"><span class="absolute left-3 top-3 rounded-full bg-white/85 px-3 py-1 text-xs font-medium text-gray-900 backdrop-blur">Italy</span>
+      </button>
+      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-md focus:outline-none focus:ring-2 focus:ring-black" data-index="2" aria-label="View Vernazza at sunset!">
+        <img src="../../photos/italy-2026/03.jpg" alt="Vernazza at sunset!" class="w-full transition duration-500 hover:scale-[1.03]" loading="lazy"><span class="absolute left-3 top-3 rounded-full bg-white/85 px-3 py-1 text-xs font-medium text-gray-900 backdrop-blur">Italy</span>
+      </button>
+      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-md focus:outline-none focus:ring-2 focus:ring-black" data-index="3" aria-label="View Snapshots from Rome!">
+        <img src="../../photos/italy-2026/04.jpg" alt="Snapshots from Rome!" class="w-full transition duration-500 hover:scale-[1.03]" loading="lazy"><span class="absolute left-3 top-3 rounded-full bg-white/85 px-3 py-1 text-xs font-medium text-gray-900 backdrop-blur">Italy</span>
+      </button>
+      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-md focus:outline-none focus:ring-2 focus:ring-black" data-index="4" aria-label="View Church in Bratislava!">
+        <img src="../../photos/bratislava/01.jpg" alt="Church in Bratislava!" class="w-full transition duration-500 hover:scale-[1.03]" loading="lazy"><span class="absolute left-3 top-3 rounded-full bg-white/85 px-3 py-1 text-xs font-medium text-gray-900 backdrop-blur">Slovakia</span>
+      </button>
+      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-md focus:outline-none focus:ring-2 focus:ring-black" data-index="5" aria-label="View View from UFO Tower in Bratislava!">
+        <img src="../../photos/bratislava/02.jpg" alt="View from UFO Tower in Bratislava!" class="w-full transition duration-500 hover:scale-[1.03]" loading="lazy"><span class="absolute left-3 top-3 rounded-full bg-white/85 px-3 py-1 text-xs font-medium text-gray-900 backdrop-blur">Slovakia</span>
+      </button>
+      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-md focus:outline-none focus:ring-2 focus:ring-black" data-index="6" aria-label="View Stairway to where?">
+        <img src="../../photos/france/01.jpg" alt="Stairway to where?" class="w-full transition duration-500 hover:scale-[1.03]" loading="lazy"><span class="absolute left-3 top-3 rounded-full bg-white/85 px-3 py-1 text-xs font-medium text-gray-900 backdrop-blur">France</span>
+      </button>
+      <button type="button" class="gallery-item relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-md focus:outline-none focus:ring-2 focus:ring-black" data-index="7" aria-label="View Tour Eiffel 🇨🇵">
+        <img src="../../photos/france/02.jpg" alt="Tour Eiffel 🇨🇵" class="w-full transition duration-500 hover:scale-[1.03]" loading="lazy"><span class="absolute left-3 top-3 rounded-full bg-white/85 px-3 py-1 text-xs font-medium text-gray-900 backdrop-blur">France</span>
+      </button>
+    </div>
+  </main>
+
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-white/80 p-4 sm:p-10" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button id="lb-close" type="button" aria-label="Close" class="absolute right-5 top-5 z-10 flex h-11 w-11 items-center justify-center rounded-full bg-white text-2xl shadow hover:bg-gray-100">×</button>
+    <button id="lb-prev" type="button" aria-label="Previous photo" class="absolute left-3 sm:left-6 top-1/2 z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white text-2xl shadow hover:bg-gray-100">‹</button>
+    <button id="lb-next" type="button" aria-label="Next photo" class="absolute right-3 sm:right-6 top-1/2 z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white text-2xl shadow hover:bg-gray-100">›</button>
+    <figure class="max-w-5xl text-center">
+      <img id="lightbox-img" src="" alt="" class="mx-auto w-auto max-w-full rounded-md shadow-2xl">
+      <figcaption class="mt-4 text-sm text-gray-800">
+        <span id="lb-caption" class="font-medium"></span>
+        <span id="lb-location" class="block text-gray-500"></span>
+        <a id="lb-link" href="#" target="_blank" rel="noopener" class="mt-1 inline-block underline underline-offset-4">View on Instagram</a>
+        <span id="lb-count" class="block mt-1 text-gray-400"></span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <script>
+    const photos = [{"src": "../../photos/italy-2026/01.jpg", "caption": "View points in Santa Magdalena!", "location": "Italy \u00b7 St. Magdalena", "url": "https://www.instagram.com/p/DZ8wr3Gkgsa/", "country": "Italy"}, {"src": "../../photos/italy-2026/02.jpg", "caption": "Mountains of Alpe di Siusi!", "location": "Italy \u00b7 Dolomites, Italian Alps", "url": "https://www.instagram.com/p/DZneGmRj_Fp/", "country": "Italy"}, {"src": "../../photos/italy-2026/03.jpg", "caption": "Vernazza at sunset!", "location": "Italy \u00b7 Vernazza, Cinque Terre, Italy", "url": "https://www.instagram.com/p/DZbLRvOmdxp/", "country": "Italy"}, {"src": "../../photos/italy-2026/04.jpg", "caption": "Snapshots from Rome!", "location": "Italy \u00b7 Rome, Italy", "url": "https://www.instagram.com/p/DZQq93qkl45/", "country": "Italy"}, {"src": "../../photos/bratislava/01.jpg", "caption": "Church in Bratislava!", "location": "Slovakia \u00b7 Bratislava, Slovakia", "url": "https://www.instagram.com/p/CyjHaaWRfSO/", "country": "Slovakia"}, {"src": "../../photos/bratislava/02.jpg", "caption": "View from UFO Tower in Bratislava!", "location": "Slovakia \u00b7 Ufo tower Bratislava", "url": "https://www.instagram.com/p/CuK6RSJSZkU/", "country": "Slovakia"}, {"src": "../../photos/france/01.jpg", "caption": "Stairway to where?", "location": "France", "url": "https://www.instagram.com/p/CxoVxqPSAkk/", "country": "France"}, {"src": "../../photos/france/02.jpg", "caption": "Tour Eiffel \ud83c\udde8\ud83c\uddf5", "location": "France", "url": "https://www.instagram.com/p/CtY80i5N-eF/", "country": "France"}];
+    const box = document.getElementById('lightbox');
+    const img = document.getElementById('lightbox-img');
+    let current = 0;
+    function show(i) {
+      current = (i + photos.length) % photos.length;
+      img.src = photos[current].src;
+      img.alt = photos[current].caption;
+      document.getElementById('lb-caption').textContent = photos[current].caption;
+      document.getElementById('lb-location').textContent = photos[current].location;
+      document.getElementById('lb-link').href = photos[current].url;
+      document.getElementById('lb-count').textContent = (current + 1) + ' / ' + photos.length;
+    }
+    function open(i) { show(i); box.classList.remove('hidden'); box.classList.add('flex'); document.body.style.overflow = 'hidden'; }
+    function close() { box.classList.add('hidden'); box.classList.remove('flex'); document.body.style.overflow = ''; }
+    document.querySelectorAll('.gallery-item').forEach(el => el.addEventListener('click', () => open(Number(el.dataset.index))));
+    document.getElementById('lb-close').addEventListener('click', close);
+    document.getElementById('lb-prev').addEventListener('click', e => { e.stopPropagation(); show(current - 1); });
+    document.getElementById('lb-next').addEventListener('click', e => { e.stopPropagation(); show(current + 1); });
+    box.addEventListener('click', e => { if (e.target === box) close(); });
+    document.addEventListener('keydown', e => {
+      if (box.classList.contains('hidden')) return;
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowLeft') show(current - 1);
+      if (e.key === 'ArrowRight') show(current + 1);
+    });
+  </script>
+</body>
+</html>
